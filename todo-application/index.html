@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>My Daily Tasks</h1>
+      <p>Organize and track your day.</p>
+    </header>
+
+    <section aria-label="Add a task">
+      <form class="task-form">
+        <div class="field">
+          <label for="title">Task title</label>
+          <input type="text" id="title" placeholder="Enter a task">
+        </div>
+        <div class="field">
+          <label for="due">Due date</label>
+          <input type="date" id="due">
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option>Low</option>
+            <option selected>Medium</option>
+            <option>High</option>
+          </select>
+        </div>
+        <button type="button" class="add">Add Task</button>
+      </form>
+    </section>
+
+    <nav class="filters" aria-label="Task filters">
+      <button type="button" class="active">All</button>
+      <button type="button">Active</button>
+      <button type="button">Completed</button>
+    </nav>
+
+    <section aria-label="Task list">
+      <ul class="task-list">
+        <li class="task">
+          <input type="checkbox" id="t1">
+          <div class="task-info">
+            <label class="task-title" for="t1">Finish web assignment</label>
+            <span class="priority high">High</span>
+            <span>Due: <time datetime="2027-01-02">2 Jan 2027</time></span>
+          </div>
+          <div class="actions">
+            <button type="button">Edit</button>
+            <button type="button" class="delete">Delete</button>
+          </div>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="t2" checked>
+          <div class="task-info">
+            <label class="task-title" for="t2">Read Git and GitHub notes</label>
+            <span class="priority medium">Medium</span>
+            <span>Due: <time datetime="2027-01-04">4 Jan 2027</time></span>
+          </div>
+          <div class="actions">
+            <button type="button">Edit</button>
+            <button type="button" class="delete">Delete</button>
+          </div>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="t3">
+          <div class="task-info">
+            <label class="task-title" for="t3">Buy groceries</label>
+            <span class="priority low">Low</span>
+            <span>Due: <time datetime="2027-01-05">5 Jan 2027</time></span>
+          </div>
+          <div class="actions">
+            <button type="button">Edit</button>
+            <button type="button" class="delete">Delete</button>
+          </div>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="t4">
+          <div class="task-info">
+            <label class="task-title" for="t4">Prepare presentation</label>
+            <span class="priority high">High</span>
+            <span>Due: <time datetime="2027-01-08">8 Jan 2027</time></span>
+          </div>
+          <div class="actions">
+            <button type="button">Edit</button>
+            <button type="button" class="delete">Delete</button>
+          </div>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="t5" checked>
+          <div class="task-info">
+            <label class="task-title" for="t5">Exercise for 30 minutes</label>
+            <span class="priority low">Low</span>
+            <span>Due: <time datetime="2027-01-09">9 Jan 2027</time></span>
+          </div>
+          <div class="actions">
+            <button type="button">Edit</button>
+            <button type="button" class="delete">Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
